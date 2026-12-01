@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Abdijabar Teno — Cybersecurity Researcher and Software Engineer</title>
+  <desc id="desc">A futuristic navy technology banner with a glowing network grid, circuit lines and professional identity.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset=".55" stop-color="#0A1931"/>
+      <stop offset="1" stop-color="#102B4C"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#38BDF8" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#C5A880" stop-opacity=".1"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#1D8ACB" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#1D8ACB" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#5AA9D6" stroke-opacity=".11" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.5" fill="#5AA9D6" fill-opacity=".25"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+  <ellipse cx="930" cy="170" rx="360" ry="250" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#line)" stroke-width="1.4">
+    <path d="M650 0V78H790V130H930V185H1200"/>
+    <path d="M720 360V290H820V245H1000V205H1200"/>
+    <path d="M870 0V55H1020V100H1120V145H1200"/>
+    <path d="M600 315H710V260H780V220H860"/>
+    <path d="M990 0V48H1080V82H1200"/>
+  </g>
+  <g fill="#38BDF8">
+    <circle cx="790" cy="78" r="3"/><circle cx="930" cy="130" r="3"/>
+    <circle cx="820" cy="290" r="3"/><circle cx="1000" cy="245" r="3"/>
+    <circle cx="1020" cy="55" r="3"/><circle cx="1080" cy="48" r="3"/>
+  </g>
+  <g transform="translate(900 180)" fill="none" stroke="#C5A880" stroke-opacity=".65">
+    <circle r="104" stroke-width="1.2"/>
+    <circle r="82" stroke-width="1" stroke-dasharray="4 8"/>
+    <circle r="58" stroke-width="1.2"/>
+    <path d="M-128 0H128M0-128V128M-90-90L90 90M90-90L-90 90" stroke-opacity=".35"/>
+    <path d="M0-58L50-29V29L0 58L-50 29V-29Z" stroke="#38BDF8" stroke-width="2"/>
+    <path d="M-18 0L-4 15L23-18" stroke="#C5A880" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="76" y="116" fill="#8BD8FF" font-size="14" font-weight="700" letter-spacing="5">CYBERSECURITY · ENGINEERING · INNOVATION</text>
+    <text x="72" y="184" fill="#F3F7FC" font-size="52" font-weight="800" letter-spacing="1">ABDIJABAR TENO</text>
+    <text x="76" y="226" fill="#B7C9DA" font-size="20" font-weight="500">Researching threats. Engineering solutions.</text>
+    <rect x="76" y="258" width="260" height="2" rx="1" fill="#C5A880"/>
+    <text x="76" y="290" fill="#C5A880" font-size="13" font-weight="700" letter-spacing="3">BAGOVI TECHNOLOGIES</text>
+    <text x="76" y="315" fill="#7E9BB6" font-size="11" letter-spacing="2">TECHNICALLY SPEAKING, TACTICAL TECHNOLOGY</text>
+  </g>
+  <path d="M0 340H1200" stroke="#38BDF8" stroke-opacity=".3"/>
+</svg>
